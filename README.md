@@ -1,5 +1,5 @@
 <img width="1930" height="485" alt="image" src="https://github.com/user-attachments/assets/6791947a-ab24-4783-a6cd-377e9eda582c" />
-╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳
+╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳
 
 # Nice to meet you!
 
@@ -61,7 +61,7 @@ I am currently studying the following topics & techs :
 
 Feel free to take a look at my portfolio (*currently in development*) or send me an [email](mailto:181491423+LunaireFlare@users.noreply.github.com). 
 
-╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳
+╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳
 
 <img width="33%" height="300" alt="image" src="https://github.com/user-attachments/assets/2f878720-3d10-4233-9cee-d9434876f97c" />
 <img width="33%" height="300" alt="image" src="https://github.com/user-attachments/assets/3c049681-f22b-40db-84c1-13a2f34f3ea3" />
