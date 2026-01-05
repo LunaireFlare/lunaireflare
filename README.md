@@ -1,63 +1,73 @@
-# Hi, I'm Amber [*LunaireFlare*] 🌙
+<img width="1930" height="485" alt="image" src="https://github.com/user-attachments/assets/6791947a-ab24-4783-a6cd-377e9eda582c" />
+╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳
 
->I'm an aspiring developer, passionate about **learning, creativity and tech**, and I started this journey to turn the passion into a career.
+# Nice to meet you!
+
+
+>I am Ambre, a junior full stack developer, enthusiastic about **learning, creativity and tech**.
 >
->Currently in the middle of an intensive course to become a **fullstack developer**, I am new to development (< 1 year) and always eager to develop my skills and challenge myself through exciting projects, whether solo or in a team!
+>As a former historical researcher, my passion for exploring new topics and leading in-depth projects translates into development through my interest in new technologies as well as conceiving and developing creative solutions where frontend, backend and databases work together seamlessly to provide intuitive and secure user experiences, anchored in real-life needs.
+>
+>Having just completed an intensive course (**bachelor level**) allying application conception and development, and a four-month internship,  I am always eager to develop my skills and challenge myself through exciting projects, which is why I am currently looking for an apprenticeship to pursue a masters in **Software Architecture**.
 
 ---
 
-## Tech Stack
+## 🟄 Tech Stack
 
-### Front-End Development
-###### Languages
+###### Front-End
+
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black)
-
-###### Frameworks & Librairies
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-###### Tools
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+###### Back-End
 
-### Back-End Development
-###### Servers & Frameworks
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-
-###### Databases
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white)
 
 ###### Tools
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE)
 ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
-### Tools
-###### UI/UX & Design
+###### Design
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Gimp Gnu Image Manipulation Program](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF)
-
-###### Version Control
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-###### Collaborative Tools
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-![ClickUp](https://img.shields.io/badge/clickup-7B68EE.svg?style=for-the-badge&logo=clickup&logoColor=white)
+![Affinity Designer](https://img.shields.io/badge/affinity%20designer-%231B72BE.svg?style=for-the-badge&logo=affinity-designer&logoColor=white)
 
 ---
 
-## Let's connect!
-You can take a look at my portfolio (*coming soon*) or send me an [email](mailto:181491423+LunaireFlare@users.noreply.github.com). 
+## 🟄 Current goals
 
-***Happy coding!***
+I am currently studying the following topics & techs :
+- [ ] Java with Spring Boot
+- [ ] Angular
+- [ ] Design Patterns
+- [ ] Algorithms
+
+---
+
+## 🟄 Let's connect!
+
+Feel free to take a look at my portfolio (*currently in development*) or send me an [email](mailto:181491423+LunaireFlare@users.noreply.github.com). 
+
+╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳
+
+<img width="33%" height="300" alt="image" src="https://github.com/user-attachments/assets/2f878720-3d10-4233-9cee-d9434876f97c" />
+<img width="33%" height="300" alt="image" src="https://github.com/user-attachments/assets/3c049681-f22b-40db-84c1-13a2f34f3ea3" />
+<img width="33%" height="300" alt="image" src="https://github.com/user-attachments/assets/13626cfc-88dd-48d8-a10d-5b438bc6705f" />
+
+_🇵‌🇭‌🇴‌🇹‌🇴‌🇬‌🇷‌🇦‌🇵‌🇭‌🇸‌ 🇦‌🇷‌🇪‌ 🇨‌🇴‌🇺‌🇷‌🇹‌🇪‌🇸‌🇾‌ 🇴‌🇫‌ 🇹‌🇭‌🇪‌ 🇭‌🇺‌🇧‌🇧‌🇱‌🇪‌ 🇸‌🇵‌🇦‌🇨‌🇪‌ 🇹‌🇪‌🇱‌🇪‌🇸‌🇨‌🇴‌🇵‌🇪‌_
 
 <!--
 **LunaireFlare/lunaireflare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
