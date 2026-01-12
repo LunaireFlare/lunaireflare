@@ -60,7 +60,7 @@ I am currently studying the following topics & techs :
 
 ## 🟄 Let's connect!
 
-Feel free to take a look at my portfolio (*currently in development*) or send me an [email](mailto:181491423+LunaireFlare@users.noreply.github.com). 
+Feel free to take a look at my [portfolio](https://lunaireflare.github.io/portfolio/) or send me an [email](mailto:181491423+LunaireFlare@users.noreply.github.com). 
 
 ╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳╳
 
